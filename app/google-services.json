@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849357027241",
+    "project_id": "rozruchwat",
+    "storage_bucket": "rozruchwat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849357027241:android:59ffa856d1fa0f8a86f6b8",
+        "android_client_info": {
+          "package_name": "pl.wat.rozruch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVxOom3s_0QizmD7V9kTTCldcFNmjO_S8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
